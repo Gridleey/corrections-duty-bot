@@ -1,0 +1,5 @@
+node_modules/
+Token.txt
+Index Backup copy.txt
+*.txt
+.env
